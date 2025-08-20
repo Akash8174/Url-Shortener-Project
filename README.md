@@ -21,3 +21,11 @@ It generates short links using **Nanoid/UUID** and provides authentication using
    ```bash
    git clone https://github.com/YOUR-USERNAME/Url-Shortener-Project.git
    cd Url-Shortener-Project
+
+2. Install dependencies:
+   ```bash
+   npm install
+
+3. Start the server:
+   ```bash
+   npm start
